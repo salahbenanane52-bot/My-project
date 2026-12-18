@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chemises & Co - Homme • Femme • Bébé</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Icônes Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root {
+      --primary: #0d6efd;
+      --dark: #212529;
+    }
+
+    /* Smart Navbar */
+    .navbar {
+      transition: transform 0.3s ease-in-out;
+    }
+    .navbar-hidden {
+      transform: translateY(-100%);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)),
+        url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .category-card {
+      transition: all 0.3s ease;
+      border: none;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .category-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .category-img {
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .card-title {
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">Chemises & Co</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="homme.html">Homme</a></li>
+          <li class="nav-item"><a class="nav-link" href="femme.html">Femme</a></li>
+          <li class="nav-item"><a class="nav-link" href="bebe.html">Bébé</a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-cart2 fs-5"></i> Panier</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-center">
+    <div class="container">
+      <h1 class="display-3 fw-bold mb-3">Chemises pour toute la famille</h1>
+      <p class="lead fs-4 mb-4">Qualité • Style • Prix doux</p>
+      <a href="#categories" class="btn btn-light btn-lg px-5 py-3 fw-bold">Voir les collections →</a>
+    </div>
+  </section>
+
+  <!-- Catégories -->
+  <section id="categories" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 display-5 fw-bold">Nos Collections</h2>
+
+      <div class="row g-4">
+
+        <!-- Homme -->
+        <div class="col-md-4">
+          <div class="card category-card h-100" id="homme">
+            <img src="images/Nailed it_.jpg" class="card-img-top category-img" alt="Chemise homme">
+            <div class="card-body text-center">
+              <h3 class="card-title">Homme</h3>
+              <p class="card-text text-muted">Chemises classiques, slim, casual, oxford, denim...</p>
+              <a href="homme.html" class="btn btn-primary btn-lg mt-2">Découvrir →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Femme -->
+        <div class="col-md-4">
+          <div class="card category-card h-100" id="femme">
+            <img src="images/istockphoto-1310814041-612x612.jpg" class="card-img-top category-img" alt="Chemisier femme">
+            <div class="card-body text-center">
+              <h3 class="card-title">Femme</h3>
+              <p class="card-text text-muted">Chemisiers fluides, oversize, rayures, satin, broderies...</p>
+              <a href="femme.html" class="btn btn-primary btn-lg mt-2">Découvrir →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bébé / Enfant -->
+        <div class="col-md-4">
+          <div class="card category-card h-100" id="bebe">
+            <img src="images/946da984-ae8f-482b-85a9-d726598db29e.__CR179,0,3165,1958_PT0_SX970_V1___.jpg"
+              class="card-img-top category-img" alt="Chemise bébé">
+            <div class="card-body text-center">
+              <h3 class="card-title">Bébé & Enfant</h3>
+              <p class="card-text text-muted">Bodies, chemisettes, liberty, carreaux, motifs mignons...</p>
+              <a href="bebe.html" class="btn btn-primary btn-lg mt-2">Découvrir →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p class="mb-2">© 2026 Chemises & Co - Casablanca, Maroc</p>
+      <p class="mb-0 small">Livraison partout au Maroc • Paiement à la livraison • Retour gratuit sous 15 jours</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Smart Navbar Script -->
+  <script>
+    let lastScrollTop = 0;
+    const navbar = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+      let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+      if (scrollTop > lastScrollTop && scrollTop > 80) {
+        navbar.classList.add('navbar-hidden');
+      } else {
+        navbar.classList.remove('navbar-hidden');
+      }
+
+      lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+    });
+  </script>
+</body>
+
+</html>

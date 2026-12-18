@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chemises Bébé & Enfant - Chemises & Co</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
+        crossorigin="anonymous">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root {
+      --primary: #0d6efd;
+      --dark: #212529;
+    }
+
+    /* Smart Navbar */
+    .navbar {
+      transition: transform 0.3s ease-in-out;
+    }
+    .navbar-hidden {
+      transform: translateY(-100%);
+    }
+
+    .product-card {
+      position: relative;
+      transition: all 0.3s ease;
+      border: none;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+    .product-img {
+      height: 320px;
+      object-fit: cover;
+      width: 100%;
+      transition: opacity 0.15s ease-in-out;
+    }
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+                  url('https://images.unsplash.com/photo-1607345366928-199ea4a2e269?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+    }
+    .size-options .btn-outline-secondary {
+      margin: 0 4px 8px;
+      min-width: 45px;
+    }
+    .size-options .btn-check:checked + .btn {
+      background-color: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+    .thumbnail-img {
+      height: 70px;
+      object-fit: cover;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+      border-radius: 4px;
+    }
+    .thumbnail-img.active,
+    .thumbnail-img:hover {
+      border-color: var(--primary);
+      transform: scale(1.04);
+    }
+    .arrow-nav {
+      position: absolute;
+      top: 25%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      background: rgba(0,0,0,0.4);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 1.6rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+      z-index: 5;
+      user-select: none;
+    }
+    .arrow-nav:hover {
+      background: rgba(13,110,253,0.85);
+      transform: translateY(-50%) scale(1.12);
+    }
+    .arrow-nav.prev { left: 10px; }
+    .arrow-nav.next { right: 10px; }
+  </style>
+</head>
+<body class="bg-light">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="index.html">Chemises & Co</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="homme.html">Homme</a></li>
+        <li class="nav-item"><a class="nav-link" href="femme.html">Femme</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bebe.html">Bébé</a></li>
+        <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-cart2 fs-5"></i> Panier</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-3">Collection Bébé & Enfant</h1>
+    <p class="lead fs-4">Bodies, chemisettes, motifs adorables – Tout doux pour les petits</p>
+  </div>
+</section>
+
+<!-- Produits -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Nos plus jolies tenues pour bébé</h2>
+    <div class="row g-4">
+
+      <!-- 1. Chemise comfort pour garçon -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/01821500712-e1.jpg" 
+               class="card-img-top product-img main-img" alt="Chemise comfort pour garçon">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/01821500712-e1.jpg" class="thumbnail-img active" alt="Face">
+            <img src="images/01821500712-e2.jpg" class="thumbnail-img" alt="Dos">
+            <img src="images/01821500712-e3.jpg" class="thumbnail-img" alt="Détail col">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Chemise comfort pour garçon</h5>
+            <p class="price text-primary">140 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+              <div>
+                <input type="radio" class="btn-check" name="b-size1" id="b-size1-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size1-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size1" id="b-size1-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size1-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size1" id="b-size1-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size1-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size1" id="b-size1-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size1-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size1" id="b-size1-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size1-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Chemise manches courtes col mao en gaze pour bébé garçon -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/HLAO18_ECR_1_X.jpg" 
+               class="card-img-top product-img main-img" alt="Chemise manches courtes col mao en gaze pour bébé garçon">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/HLAO18_ECR_1_X.jpg" class="thumbnail-img active" alt="Face">
+            <img src="images/HLAO18_ECR_2_X.jpg" class="thumbnail-img" alt="Dos">
+            <img src="images/HLAO18_ECR_3_X.jpg" class="thumbnail-img" alt="Détail">
+          </div>
+          
+          <div class="card-body text-center">
+            <h5 class="card-title">Chemise manches courtes col mao en gaze pour bébé garçon</h5>
+            <p class="price text-primary">125 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+              <div>
+                <input type="radio" class="btn-check" name="b-size2" id="b-size2-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size2-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size2" id="b-size2-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size2-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size2" id="b-size2-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size2-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size2" id="b-size2-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size2-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size2" id="b-size2-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size2-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Chemise manches longues en maille fantaisie à poche -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/HLAM69_JAM_1_X.jpg" 
+               class="card-img-top product-img main-img" alt="Chemise manches longues en maille fantaisie à poche">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/HLAM69_JAM_1_X.jpg" class="thumbnail-img active" alt="Face">
+            <img src="images/HLAM69_JAM_2_X.jpg" class="thumbnail-img" alt="Dos">
+            <img src="images/HLAM69_JAM_3_X.jpg" class="thumbnail-img" alt="Détail">
+          </div>
+          
+          <div class="card-body text-center">
+            <h5 class="card-title">Chemise manches longues en maille fantaisie à poche</h5>
+            <p class="price text-primary">140 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+              <div>
+                <input type="radio" class="btn-check" name="b-size3" id="b-size3-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size3-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size3" id="b-size3-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size3-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size3" id="b-size3-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size3-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size3" id="b-size3-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size3-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size3" id="b-size3-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size3-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Chemise manches longues coton bleu ciel bébé garçon -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/chemise-manches-longues-coton-bleu-ciel-bebeg-vue1-36165600864527393.webp" 
+               class="card-img-top product-img main-img" alt="Chemise manches longues coton bleu ciel bébé garçon">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/chemise-manches-longues-coton-bleu-ciel-bebeg-vue1-36165600864527393.webp" class="thumbnail-img active" alt="Face">
+            <img src="images/chemise-manches-longues-coton-bleu-ciel-bebeg-vue2-36165600864527393.webp" class="thumbnail-img" alt="Dos">
+            <img src="images/chemise-manches-longues-coton-bleu-ciel-bebeg-vue3-36165600864527393.webp" class="thumbnail-img" alt="Portée">
+          </div>
+          
+          <div class="card-body text-center">
+            <h5 class="card-title">Chemise manches longues coton bleu ciel bébé garçon</h5>
+            <p class="card-text text-muted mb-2"></p>
+            <p class="price text-primary">140 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+               <div>
+                <input type="radio" class="btn-check" name="b-size4" id="b-size4-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size4-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size4" id="b-size4-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size4-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size4" id="b-size4-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size4-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size4" id="b-size4-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size4-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size4" id="b-size4-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size4-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Blouse avec volants en gaze de coton ecru bébé fille -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/blouse-avec-volants-en-gaze-de-coton-ecru-bebef-vue2-36165600831277384.webp" 
+               class="card-img-top product-img main-img" alt="Blouse avec volants en gaze de coton ecru bébé fille">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/blouse-avec-volants-en-gaze-de-coton-ecru-bebef-vue2-36165600831277384.webp" class="thumbnail-img active" alt="Face">
+            <img src="images/blouse-avec-volants-en-gaze-de-coton-ecru-bebef-vue1-36165600831277384.webp" class="thumbnail-img" alt="Dos">
+            <img src="images/blouse-avec-volants-en-gaze-de-coton-ecru-bebef-vue3-36165600831277384.webp" class="thumbnail-img" alt="Détail">
+          </div>
+          
+          <div class="card-body text-center">
+            <h5 class="card-title">Blouse avec volants en gaze de coton ecru bébé fille</h5>
+            <p class="card-text text-muted mb-2"></p>
+            <p class="price text-primary">110 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+              <div>
+                <input type="radio" class="btn-check" name="b-size5" id="b-size5-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size5-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size5" id="b-size5-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size5-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size5" id="b-size5-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size5-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size5" id="b-size5-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size5-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size5" id="b-size5-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size5-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Blouse col claudine gaze de coton blanc bébé fille -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/blouse-col-claudine-gaze-de-coton-blanc-bebef-vue1-36165610927152849.webp" 
+               class="card-img-top product-img main-img" alt="Blouse col claudine gaze de coton blanc bébé fille">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/blouse-col-claudine-gaze-de-coton-blanc-bebef-vue1-36165610927152849.webp" class="thumbnail-img active" alt="Face">
+            <img src="images/blouse-col-claudine-gaze-de-coton-blanc-bebef-vue2-36165610927152849.webp" class="thumbnail-img" alt="Dos">
+            <img src="images/blouse-col-claudine-gaze-de-coton-blanc-bebef-vue3-36165610927152849.webp" class="thumbnail-img" alt="Détail col">
+          </div>
+          
+          <div class="card-body text-center">
+            <h5 class="card-title">Blouse col claudine gaze de coton blanc bébé fille</h5>
+            <p class="card-text text-muted mb-2"></p>
+            <p class="price text-primary">150 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+               <div>
+                <input type="radio" class="btn-check" name="b-size6" id="b-size6-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size6-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size6" id="b-size6-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size6-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size6" id="b-size6-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size6-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size6" id="b-size6-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size6-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size6" id="b-size6-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size6-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Robe tricot évasée manches longues vert canard bébé fille -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/robe-tricot-evasee-manches-longues-vert-canard-bebef-vue1-36165610984404168.webp" 
+               class="card-img-top product-img main-img" alt="Robe tricot évasée manches longues vert canard bébé fille">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/robe-tricot-evasee-manches-longues-vert-canard-bebef-vue1-36165610984404168.webp" class="thumbnail-img active" alt="Face">
+            <img src="images/robe-tricot-evasee-manches-longues-vert-canard-bebef-vue2-36165610984404168.webp" class="thumbnail-img" alt="Dos">
+            <img src="images/robe-tricot-evasee-manches-longues-vert-canard-bebef-vue3-36165610984404168.webp" class="thumbnail-img" alt="Détail poche">
+          </div>
+          
+          <div class="card-body text-center"> 
+            <h5 class="card-title">Robe tricot évasée manches longues vert canard bébé fille</h5>
+            <p class="card-text text-muted mb-2"></p>
+            <p class="price text-primary">160 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+              <div>
+                <input type="radio" class="btn-check" name="b-size7" id="b-size7-6m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size7-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size7" id="b-size7-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size7-6m">12M</label>
+                <input type="radio" class="btn-check" name="b-size7" id="b-size7-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size7-24m">24M</label>
+                <input type="radio" class="btn-check" name="b-size7" id="b-size7-3A" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size7-3A">3A</label>
+                <input type="radio" class="btn-check" name="b-size7" id="b-size7-4A" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size7-4A">4A</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 8. Ensemble 2 pièces robe et sous pull Noël rouge bébé fille -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="images/ensemble-2-pieces-robe-et-sous-pull-noel-rouge-bebef-vue1-36165600886844214.webp" 
+               class="card-img-top product-img main-img" alt="Ensemble 2 pièces robe et sous pull Noël rouge bébé fille">
+          <button class="arrow-nav prev" type="button" aria-label="Image précédente">‹</button>
+          <button class="arrow-nav next" type="button" aria-label="Image suivante">›</button>
+          <div class="d-flex justify-content-center gap-2 mt-2 px-2 thumbnails">
+            <img src="images/ensemble-2-pieces-robe-et-sous-pull-noel-rouge-bebef-vue1-36165600886844214.webp" class="thumbnail-img active" alt="Face">
+            <img src="images/ensemble-2-pieces-robe-et-sous-pull-noel-rouge-bebef-vue2-36165600886844214.webp" class="thumbnail-img" alt="Dos">
+            <img src="images/ensemble-2-pieces-robe-et-sous-pull-noel-rouge-bebef-vue3-36165600886844214.webp" class="thumbnail-img" alt="Détail poche">
+          </div>
+          
+          <div class="card-body text-center"> 
+            <h5 class="card-title">Ensemble 2 pièces robe et sous pull Noël rouge bébé fille</h5>
+            <p class="card-text text-muted mb-2"></p>
+            <p class="price text-primary">190 DH</p>
+            
+            <div class="size-options mt-3 mb-3">
+              <p class="fw-bold small mb-2">Tailles disponibles :</p>
+             <div>
+                <input type="radio" class="btn-check" name="b-size8" id="b-size8-3m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size8-3m">3M</label>
+                <input type="radio" class="btn-check" name="b-size8" id="b-size8-6m" autocomplete="off" checked>
+                <label class="btn btn-outline-secondary btn-sm" for="b-size8-6m">6M</label>
+                <input type="radio" class="btn-check" name="b-size8" id="b-size8-12m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size8-12m">12M</label>
+                <input type="radio" class="btn-check" name="b-size8" id="b-size8-18m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size8-18m">18M</label>
+                <input type="radio" class="btn-check" name="b-size8" id="b-size8-24m" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="b-size8-24m">24M</label>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-2">Ajouter au panier</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+    <p class="mb-2">© 2026 Chemises & Co - Casablanca, Maroc</p>
+    <p class="mb-0 small">Livraison partout au Maroc • Paiement à la livraison • Retour gratuit sous 15 jours</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+        crossorigin="anonymous"></script>
+
+<!-- Script pour le switch d'images et Smart Navbar -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // Smart Navbar
+  let lastScrollTop = 0;
+  const navbar = document.querySelector('.navbar');
+
+  window.addEventListener('scroll', () => {
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (scrollTop > lastScrollTop && scrollTop > 80) {
+      navbar.classList.add('navbar-hidden');
+    } else {
+      navbar.classList.remove('navbar-hidden');
+    }
+
+    lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+  });
+
+  // Switch d'images
+  document.querySelectorAll('.product-card').forEach(card => {
+    const mainImage = card.querySelector('.main-img');
+    const thumbs = card.querySelectorAll('.thumbnail-img');
+    const prevBtn = card.querySelector('.arrow-nav.prev');
+    const nextBtn = card.querySelector('.arrow-nav.next');
+
+    if (!mainImage || thumbs.length === 0) return;
+
+    const images = Array.from(thumbs).map(thumb => ({
+      src: thumb.src,
+      alt: thumb.alt
+    }));
+
+    let currentIndex = 0;
+
+    function changeImage(index) {
+      if (index < 0) index = images.length - 1;
+      if (index >= images.length) index = 0;
+
+      currentIndex = index;
+
+      thumbs.forEach(t => t.classList.remove('active'));
+      thumbs[currentIndex].classList.add('active');
+
+      mainImage.style.opacity = '0';
+      setTimeout(() => {
+        mainImage.src = images[currentIndex].src;
+        mainImage.alt = images[currentIndex].alt;
+        mainImage.style.opacity = '1';
+      }, 160);
+    }
+
+    card.querySelector('.thumbnails').addEventListener('click', e => {
+      const thumb = e.target.closest('.thumbnail-img');
+      if (!thumb) return;
+
+      const newIndex = Array.from(thumbs).indexOf(thumb);
+      if (newIndex !== -1) changeImage(newIndex);
+    });
+
+    if (prevBtn) prevBtn.addEventListener('click', () => changeImage(currentIndex - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => changeImage(currentIndex + 1));
+
+    let touchStartX = 0;
+    mainImage.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0].screenX;
+    });
+    mainImage.addEventListener('touchend', e => {
+      const touchEndX = e.changedTouches[0].screenX;
+      if (touchStartX - touchEndX > 50) changeImage(currentIndex + 1);
+      if (touchEndX - touchStartX > 50) changeImage(currentIndex - 1);
+    });
+  });
+});
+</script>
+
+</body>
+</html>
